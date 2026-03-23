@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Form Validator</title>
+</head>
+
+<body>
+    <form id="myForm" onsubmit="validateForm(event)">
+        <h1>Log In</h1>
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username">
+        <br><br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email">
+        <br><br>
+        <label for="password">Password:</label>
+        <div class="input-group">
+            <input type="password" id="password" name="password">
+
+            <button type="button" id="togglePassword">S</button>
+        </div>
+        <br><br>
+        <button type="submit">Submit</button>
+        <button type="button">Sign Up</button>
+        <p id="error"></p>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
